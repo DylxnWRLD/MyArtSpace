@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MyArtSpace</string>
+    <string name="pele_descripcion">Copa Mundial de la FIFA</string>
+    <string name="pele_año">1930</string>
+    <string name="pele_protagonista">Pelé</string>
+
+    <string name="messi_description">Final de la Copa del Mundo</string>
+    <string name="messi_protagonista">Lionel Messi</string>
+    <string name="messi_año">2022</string>
+
+    <string name="maradona_description">Argentina vs Inglaterra Mundial</string>
+    <string name="maradona_protagonista">Diego Maradona</string>
+    <string name="maradona_año">1986</string>
+
+    <string name="msn_description">Mejor tridente histórico</string>
+    <string name="msn_protagonista">Messi, Ney, Suarez</string>
+    <string name="msn_año">2015</string>
+</resources>
